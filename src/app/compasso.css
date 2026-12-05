@@ -994,6 +994,11 @@ textarea::placeholder {
   align-items: center;
   gap: 15px;
   flex-wrap: wrap;
+  margin-block: 16px;
+}
+.staff-calendar-meta:empty {
+  display: none;
+  margin: 0;
 }
 .staff-calendar-meta > select {
   max-width: 240px;
@@ -1757,6 +1762,8 @@ textarea::placeholder {
   }
   .staff-calendar-meta > select {
     max-width: 100%;
+    width: 100%;
+    min-height: 44px;
   }
   .tabs,
   .table-tabs,
@@ -1835,4 +1842,3 @@ textarea::placeholder {
     transition: none;
   }
 }
-
