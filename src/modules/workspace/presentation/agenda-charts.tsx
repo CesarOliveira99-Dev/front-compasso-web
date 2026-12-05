@@ -1,4 +1,5 @@
 'use client';
+import { ScrollRegion } from '@/modules/shared/presentation/scroll-region';
 import { useTimeFormats } from '@/modules/shared/presentation/timezone';
 
 import { useState } from "react";
@@ -163,7 +164,7 @@ export function AttendanceTrend({ data }: { data: AgendaAnalysis }) {
       </div>
       <details>
         <summary>Ver os números do gráfico</summary>
-        <div className="table-scroll">
+        <ScrollRegion>
           <table>
             <thead>
               <tr>
@@ -184,7 +185,7 @@ export function AttendanceTrend({ data }: { data: AgendaAnalysis }) {
               ))}
             </tbody>
           </table>
-        </div>
+        </ScrollRegion>
       </details>
     </section>
   );

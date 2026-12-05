@@ -21,7 +21,7 @@
   min-height: 78px;
 }
 .venue-topbar .brand {
-  font-size: 29px;
+  font-size: 1.8125rem;
   letter-spacing: -1.8px;
 }
 .venue-topbar .brand span {
@@ -32,7 +32,7 @@
   gap: 9px;
   align-items: center;
   color: var(--venue-muted);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .venue-back:hover {
   color: var(--venue-ink);
@@ -43,14 +43,14 @@
   gap: 7px;
   margin-left: auto;
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .venue-breadcrumb {
   display: flex;
   align-items: center;
   gap: 9px;
   padding: 22px 0;
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: var(--venue-muted);
 }
 .venue-breadcrumb > span:last-child {
@@ -104,7 +104,7 @@
   padding: 10px 14px;
   border: 1px solid #ffffff;
   border-radius: 9px;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 600;
   box-shadow: 0 3px 12px #2e2e2e15;
 }
@@ -145,7 +145,7 @@
 }
 .venue-cover-art > span {
   display: block;
-  font-size: 9px;
+  font-size: 0.5625rem;
   letter-spacing: 2.2px;
   color: var(--venue-muted);
   margin-bottom: 18px;
@@ -153,7 +153,7 @@
 }
 .venue-cover-art > strong {
   font-family: var(--font-heading);
-  font-size: 38px;
+  font-size: 2.375rem;
   line-height: 1.25;
   font-weight: 550;
   letter-spacing: -1.5px;
@@ -164,7 +164,7 @@
   display: block;
   margin-top: 20px;
   color: var(--venue-muted);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .venue-gallery-note {
   position: absolute;
@@ -174,7 +174,7 @@
   gap: 7px;
   align-items: center;
   color: var(--venue-muted);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 .venue-play {
   position: absolute;
@@ -193,7 +193,7 @@
   padding: 29px 0 27px;
 }
 .venue-kicker {
-  font-size: 9px;
+  font-size: 0.5625rem;
   letter-spacing: 1.5px;
   font-weight: 600;
   color: var(--venue-muted);
@@ -202,7 +202,7 @@
   align-items: center;
 }
 .venue-identity h1 {
-  font-size: 34px;
+  font-size: 2.125rem;
   line-height: 1.25;
   margin: 8px 0 13px;
   letter-spacing: -1.3px;
@@ -212,7 +212,7 @@
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: var(--venue-muted);
 }
 .venue-identity-meta > span,
@@ -226,7 +226,7 @@
 }
 .venue-rating strong {
   color: var(--venue-ink);
-  font-size: 13px;
+  font-size: 0.8125rem;
 }
 .venue-rating span {
   color: var(--venue-muted);
@@ -241,7 +241,7 @@
   gap: 9px;
   align-items: center;
   padding: 11px 15px;
-  font-size: 11px;
+  font-size: 0.6875rem;
   border: 1px solid #e6e6e6;
   background: #ffffff;
   border-radius: 9px;
@@ -251,7 +251,7 @@
   top: 46px;
   right: 0;
   width: 180px;
-  font-size: 10px;
+  font-size: 0.625rem;
   text-align: right;
   color: var(--venue-ink);
 }
@@ -271,7 +271,7 @@
 .venue-section-nav > a {
   white-space: nowrap;
   padding: 18px 0;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--venue-muted);
   border-bottom: 2px solid transparent;
   display: flex;
@@ -284,7 +284,7 @@
   font-weight: 600;
 }
 .venue-section-nav > a > span {
-  font-size: 9px;
+  font-size: 0.5625rem;
   background: #e9e9e9;
   border-radius: 5px;
   padding: 2px 5px;
@@ -321,7 +321,7 @@
   margin-bottom: 23px;
 }
 .venue-section-heading h2 {
-  font-size: 21px;
+  font-size: 1.3125rem;
   font-weight: 650;
   letter-spacing: -0.65px;
   margin: 7px 0 0;
@@ -329,12 +329,12 @@
 }
 .venue-section-heading p {
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
   margin: 9px 0 0;
   line-height: 1.6;
 }
 .venue-caption {
-  font-size: 10px;
+  font-size: 0.625rem;
   color: var(--venue-muted);
   padding-top: 22px;
 }
@@ -343,7 +343,7 @@
   align-items: center;
   gap: 5px;
   padding: 5px 8px;
-  font-size: 10px;
+  font-size: 0.625rem;
   color: var(--venue-muted);
   background: #f5f5f5;
   border: 1px solid #eaeaea;
@@ -389,7 +389,7 @@
   margin-bottom: 14px;
 }
 .venue-popular-item > strong {
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.5;
   margin-bottom: 8px;
 }
@@ -397,7 +397,7 @@
   display: flex;
   gap: 5px;
   align-items: center;
-  font-size: 10px;
+  font-size: 0.625rem;
   color: var(--venue-muted);
   margin-top: auto;
 }
@@ -409,7 +409,7 @@
   border-top: 1px solid #e4e4e4;
   margin-top: 14px;
   padding-top: 12px;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 .venue-search {
@@ -433,7 +433,7 @@
   width: 100%;
   padding: 13px 0;
   color: var(--venue-ink);
-  font-size: 11px;
+  font-size: 0.6875rem;
   min-width: 0;
 }
 .venue-category-tabs {
@@ -448,7 +448,7 @@
   border-radius: 7px;
   background: #ffffff;
   padding: 8px 12px;
-  font-size: 10px;
+  font-size: 0.625rem;
   color: var(--venue-muted);
   white-space: nowrap;
 }
@@ -469,12 +469,12 @@
   gap: 10px;
 }
 .venue-group-title h3 {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 650;
   margin: 0;
 }
 .venue-group-title > span {
-  font-size: 9px;
+  font-size: 0.5625rem;
   color: var(--venue-muted);
 }
 .venue-service {
@@ -513,12 +513,12 @@
 }
 .venue-service-info h4 {
   margin: 0 0 7px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   line-height: 1.45;
 }
 .venue-service-info > p {
-  font-size: 10px;
+  font-size: 0.625rem;
   color: var(--venue-muted);
   line-height: 1.7;
   margin: 0 0 9px;
@@ -529,10 +529,10 @@
   align-items: center;
   flex-wrap: wrap;
   color: var(--venue-muted);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 .venue-service-meta em {
-  font-size: 9px;
+  font-size: 0.5625rem;
   font-style: normal;
   color: var(--venue-muted);
   background: #f1f1f1;
@@ -547,13 +547,13 @@
   gap: 7px;
 }
 .venue-service-action > strong {
-  font-size: 13px;
+  font-size: 0.8125rem;
   white-space: nowrap;
   color: var(--venue-ink);
 }
 .venue-service-action > del {
   color: var(--venue-muted);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 .venue-book-small {
   display: flex;
@@ -564,7 +564,7 @@
   background: var(--venue-ink);
   border: 1px solid #5d5d5d;
   border-radius: 7px;
-  font-size: 10px;
+  font-size: 0.625rem;
   font-weight: 550;
 }
 .venue-book-small:hover {
@@ -576,7 +576,7 @@
   padding: 24px;
 }
 .venue-reservation h2 {
-  font-size: 25px;
+  font-size: 1.5625rem;
   line-height: 1.35;
   font-weight: 550;
   letter-spacing: -0.8px;
@@ -584,7 +584,7 @@
 }
 .venue-reservation > p {
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
   line-height: 1.85;
   margin: 0;
 }
@@ -598,11 +598,11 @@
   border-top: 1px solid #e1e1e1;
 }
 .venue-from-price span {
-  font-size: 10px;
+  font-size: 0.625rem;
   color: var(--venue-muted);
 }
 .venue-from-price strong {
-  font-size: 18px;
+  font-size: 1.125rem;
   color: var(--venue-ink);
 }
 .venue-primary {
@@ -614,7 +614,7 @@
   border-radius: 8px;
   background: var(--venue-ink);
   color: #ffffff;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 550;
   margin-top: 19px;
 }
@@ -626,7 +626,7 @@
   justify-content: center;
   gap: 5px;
   color: var(--venue-muted);
-  font-size: 9px;
+  font-size: 0.5625rem;
   margin-top: 13px;
   line-height: 1.6;
 }
@@ -637,7 +637,7 @@
   margin-bottom: 19px;
 }
 .venue-card-title h2 {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 650;
   line-height: 1.4;
   margin: 0;
@@ -653,7 +653,7 @@
   flex-shrink: 0;
 }
 .venue-card > p {
-  font-size: 11px;
+  font-size: 0.6875rem;
   line-height: 1.85;
   color: var(--venue-muted);
 }
@@ -663,11 +663,11 @@
   margin-top: 18px;
 }
 .venue-address strong {
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .venue-address p {
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
   line-height: 1.8;
   margin: 7px 0 12px;
 }
@@ -676,7 +676,7 @@
   align-items: center;
   gap: 7px;
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
   padding: 0;
   background: none;
   border: 0;
@@ -700,11 +700,11 @@
   gap: 4px;
 }
 .venue-contact small {
-  font-size: 9px;
+  font-size: 0.5625rem;
   color: var(--venue-muted);
 }
 .venue-contact strong {
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 550;
   color: var(--venue-ink);
 }
@@ -716,7 +716,7 @@
   justify-content: space-between;
   align-items: center;
   gap: 6px;
-  font-size: 10px;
+  font-size: 0.625rem;
   padding: 10px 0;
   border-bottom: 1px solid #f1f1f1;
   color: var(--venue-muted);
@@ -731,7 +731,7 @@
   gap: 5px;
 }
 .venue-hours dt span {
-  font-size: 8px;
+  font-size: 0.5rem;
   border-radius: 3px;
   background: #f1f1f1;
   color: var(--venue-muted);
@@ -743,7 +743,7 @@
 }
 .venue-card .venue-footnote {
   color: var(--venue-muted);
-  font-size: 9px;
+  font-size: 0.5625rem;
   line-height: 1.7;
   margin: 15px 0 0;
 }
@@ -766,16 +766,16 @@
   display: grid;
   place-items: center;
   color: var(--venue-muted);
-  font-size: 10px;
+  font-size: 0.625rem;
   flex-shrink: 0;
 }
 .venue-how strong {
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 550;
 }
 .venue-how p {
   color: var(--venue-muted);
-  font-size: 10px;
+  font-size: 0.625rem;
   line-height: 1.75;
   margin: 5px 0 0;
 }
@@ -801,7 +801,7 @@
   border-radius: 50%;
   background: #eaeaea;
   color: var(--venue-muted);
-  font-size: 19px;
+  font-size: 1.1875rem;
   border: 4px solid #f6f6f6;
 }
 .venue-person-avatar.shade-1 {
@@ -813,12 +813,12 @@
   color: var(--venue-muted);
 }
 .venue-person h3 {
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 600;
   margin: 0 0 7px;
 }
 .venue-person p {
-  font-size: 10px;
+  font-size: 0.625rem;
   line-height: 1.7;
   color: var(--venue-muted);
   margin: 0 0 14px;
@@ -828,7 +828,7 @@
   align-items: center;
   gap: 3px;
   color: var(--venue-muted);
-  font-size: 8px;
+  font-size: 0.5rem;
 }
 .venue-section .reputation-summary {
   margin-top: 0;
@@ -837,17 +837,17 @@
   border-bottom: 1px solid #efefef;
 }
 .venue-section .reputation-score strong {
-  font-size: 44px;
+  font-size: 2.75rem;
   color: var(--venue-ink);
 }
 .venue-section .reputation-score span {
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 .venue-review-note {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  font-size: 10px;
+  font-size: 0.625rem;
   line-height: 1.7;
   color: var(--venue-muted);
   padding: 18px 0;
@@ -873,7 +873,7 @@
   height: 35px;
   background: #f1f1f1;
   border-radius: 50%;
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: var(--venue-muted);
 }
 .venue-review header > div {
@@ -881,26 +881,26 @@
   gap: 4px;
 }
 .venue-review header strong {
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .venue-review header > div > span {
   display: flex;
   gap: 3px;
   color: var(--venue-muted);
-  font-size: 8px;
+  font-size: 0.5rem;
 }
 .venue-review time {
   margin-left: auto;
-  font-size: 9px;
+  font-size: 0.5625rem;
   color: var(--venue-muted);
 }
 .venue-review > p {
   color: var(--venue-muted);
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.8;
 }
 .venue-review > small {
-  font-size: 9px;
+  font-size: 0.5625rem;
   color: var(--venue-muted);
 }
 .venue-review-reply {
@@ -911,11 +911,11 @@
   border-radius: 0 7px 7px 0;
 }
 .venue-review-reply strong {
-  font-size: 10px;
+  font-size: 0.625rem;
   color: var(--venue-muted);
 }
 .venue-review-reply p {
-  font-size: 11px;
+  font-size: 0.6875rem;
   line-height: 1.8;
   color: var(--venue-muted);
   margin-bottom: 0;
@@ -930,13 +930,13 @@
   opacity: 0.65;
 }
 .venue-empty h3 {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--venue-muted);
   margin: 0 0 8px;
   font-weight: 550;
 }
 .venue-empty p {
-  font-size: 11px;
+  font-size: 0.6875rem;
   line-height: 1.8;
   margin: 0 auto 12px;
   max-width: 350px;
@@ -954,17 +954,17 @@
 }
 .venue-footer .brand {
   color: var(--venue-ink);
-  font-size: 24px;
+  font-size: 1.5rem;
 }
 .venue-footer p {
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 .venue-footer > a:last-child {
   margin-left: auto;
   display: flex;
   gap: 5px;
   align-items: center;
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 .venue-mobile-reserve {
   display: none;
@@ -980,7 +980,7 @@
   color: var(--venue-muted);
 }
 .venue-loading h1 {
-  font-size: 24px;
+  font-size: 1.5rem;
 }
 @media (min-width: 1000px) {
   .venue-sidebar > .venue-reservation {
@@ -1006,7 +1006,7 @@
     display: none;
   }
   .venue-section-heading h2 {
-    font-size: 19px;
+    font-size: 1.1875rem;
   }
   .venue-service {
     grid-template-columns: minmax(0, 1fr) auto;
@@ -1038,7 +1038,7 @@
     gap: 15px;
   }
   .venue-topbar .brand {
-    font-size: 26px;
+    font-size: 1.625rem;
   }
   .venue-back {
     font-size: 0;
@@ -1049,11 +1049,11 @@
   }
   .venue-back::after {
     content: 'Explorar';
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .venue-breadcrumb {
     padding: 16px 0;
-    font-size: 10px;
+    font-size: 0.625rem;
     gap: 6px;
     flex-wrap: wrap;
   }
@@ -1079,16 +1079,16 @@
     padding: 29px 25px;
   }
   .venue-cover-art > strong {
-    font-size: 28px;
+    font-size: 1.75rem;
     letter-spacing: -0.8px;
   }
   .venue-cover-art > span {
-    font-size: 7px;
+    font-size: 0.4375rem;
     letter-spacing: 1.5px;
     margin-bottom: 15px;
   }
   .venue-cover-art > small {
-    font-size: 10px;
+    font-size: 0.625rem;
     margin-top: 16px;
   }
   .venue-cover-art > svg {
@@ -1104,7 +1104,7 @@
     padding: 8px 10px;
     right: 10px;
     bottom: 10px;
-    font-size: 10px;
+    font-size: 0.625rem;
   }
   .venue-identity {
     padding: 23px 0 20px;
@@ -1112,26 +1112,26 @@
     gap: 10px;
   }
   .venue-identity h1 {
-    font-size: 27px;
+    font-size: 1.6875rem;
     letter-spacing: -1px;
     margin: 9px 0 12px;
   }
   .venue-identity .venue-kicker {
-    font-size: 7px;
+    font-size: 0.4375rem;
     letter-spacing: 1.25px;
     line-height: 1.7;
   }
   .venue-identity-meta {
     flex-direction: column;
     gap: 9px;
-    font-size: 10px;
+    font-size: 0.625rem;
   }
   .venue-rating {
-    font-size: 10px;
+    font-size: 0.625rem;
     flex-wrap: wrap;
   }
   .venue-rating strong {
-    font-size: 12px;
+    font-size: 0.75rem;
   }
   .venue-identity-meta svg {
     width: 13px;
@@ -1146,7 +1146,7 @@
     display: none;
   }
   .venue-share-status {
-    font-size: 9px;
+    font-size: 0.5625rem;
     top: 65px;
   }
   .venue-section-nav {
@@ -1156,7 +1156,7 @@
     top: 0;
   }
   .venue-section-nav > a {
-    font-size: 10px;
+    font-size: 0.625rem;
     padding: 16px 0;
   }
   .venue-layout {
@@ -1178,22 +1178,22 @@
     margin-bottom: 20px;
   }
   .venue-section-heading h2 {
-    font-size: 20px;
+    font-size: 1.25rem;
     letter-spacing: -0.6px;
   }
   .venue-section-heading .venue-kicker {
-    font-size: 8px;
+    font-size: 0.5rem;
     letter-spacing: 1.2px;
   }
   .venue-section-heading p {
-    font-size: 10px;
+    font-size: 0.625rem;
   }
   .venue-count {
-    font-size: 8px;
+    font-size: 0.5rem;
     padding: 4px 6px;
   }
   .venue-caption {
-    font-size: 9px;
+    font-size: 0.5625rem;
   }
   .venue-popular-grid {
     gap: 10px;
@@ -1202,18 +1202,18 @@
     padding: 15px 13px;
   }
   .venue-popular-item > strong {
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .venue-search input {
     padding: 13px 0;
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .venue-category-tabs {
     margin: 14px -18px 20px;
     padding: 0 18px;
   }
   .venue-category-tabs button {
-    font-size: 10px;
+    font-size: 0.625rem;
     padding: 9px 12px;
   }
   .venue-service {
@@ -1223,11 +1223,11 @@
     align-items: start;
   }
   .venue-service-info h4 {
-    font-size: 12px;
+    font-size: 0.75rem;
     margin-bottom: 7px;
   }
   .venue-service-info > p {
-    font-size: 10px;
+    font-size: 0.625rem;
     line-height: 1.7;
   }
   .venue-service-action {
@@ -1235,42 +1235,42 @@
     padding-top: 1px;
   }
   .venue-service-action > strong {
-    font-size: 12px;
+    font-size: 0.75rem;
   }
   .venue-book-small {
     padding: 8px 9px;
     gap: 2px;
-    font-size: 10px;
+    font-size: 0.625rem;
   }
   .venue-service-meta {
-    font-size: 9px;
+    font-size: 0.5625rem;
   }
   .venue-service-meta em {
     margin-left: 0;
-    font-size: 8px;
+    font-size: 0.5rem;
   }
   .venue-reservation {
     display: none;
   }
   .venue-card-title h2 {
-    font-size: 14px;
+    font-size: 0.875rem;
   }
   .venue-card > p,
   .venue-address p {
-    font-size: 12px;
+    font-size: 0.75rem;
   }
   .venue-hours > div {
     padding: 12px 0;
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .venue-contact strong {
-    font-size: 13px;
+    font-size: 0.8125rem;
   }
   .venue-how strong {
-    font-size: 12px;
+    font-size: 0.75rem;
   }
   .venue-how p {
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .venue-team-grid {
     gap: 10px;
@@ -1279,13 +1279,13 @@
     padding: 20px 11px;
   }
   .venue-person h3 {
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .venue-section .reputation-summary {
     gap: 15px;
   }
   .venue-section .reputation-score strong {
-    font-size: 38px;
+    font-size: 2.375rem;
   }
   .venue-footer {
     display: grid;
@@ -1320,11 +1320,11 @@
     min-width: 0;
   }
   .venue-mobile-reserve small {
-    font-size: 9px;
+    font-size: 0.5625rem;
     color: var(--venue-muted);
   }
   .venue-mobile-reserve strong {
-    font-size: 17px;
+    font-size: 1.0625rem;
     color: var(--venue-ink);
   }
   .venue-mobile-reserve > a {
@@ -1335,7 +1335,7 @@
     background: var(--venue-ink);
     color: white;
     border-radius: 9px;
-    font-size: 11px;
+    font-size: 0.6875rem;
     flex-shrink: 0;
   }
   .venue-section,
@@ -1356,69 +1356,69 @@
   }
 }
 .venue-service-info h4 {
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 .venue-service-info > p {
   color: var(--venue-muted);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .venue-service-meta {
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .venue-book-small {
-  font-size: 11px;
+  font-size: 0.6875rem;
   padding: 9px 12px;
 }
 .venue-service-action > strong {
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 .venue-section-heading p,
 .venue-reservation > p,
 .venue-card > p,
 .venue-address p {
   color: var(--venue-muted);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .venue-hours > div {
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .venue-review-note {
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .venue-how p,
 .venue-person p {
   color: var(--venue-muted);
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .venue-empty p {
   color: var(--venue-muted);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .venue-category-tabs button {
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 @media (max-width: 760px) {
   .venue-service-info h4 {
-    font-size: 13px;
+    font-size: 0.8125rem;
   }
   .venue-service-info > p {
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .venue-service-meta {
-    font-size: 10px;
+    font-size: 0.625rem;
   }
   .venue-service-action > strong {
-    font-size: 13px;
+    font-size: 0.8125rem;
   }
   .venue-book-small {
-    font-size: 10px;
+    font-size: 0.625rem;
     padding: 9px 8px;
   }
   .venue-section-nav > a {
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
 }
 .venue-gallery-count-1 .venue-photo-0 {

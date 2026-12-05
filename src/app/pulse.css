@@ -65,7 +65,7 @@ h3 {
 }
 .brand-mark::after {
   content: 'c';
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: -2px;
   padding-right: 3px;
@@ -91,11 +91,11 @@ h3 {
   padding: 28px 32px;
 }
 .page-heading .eyebrow {
-  font-size: 11px;
+  font-size: 0.6875rem;
   letter-spacing: 1px;
 }
 .page-heading h1 {
-  font-size: 30px;
+  font-size: 1.875rem;
 }
 .pulse-section-nav {
   display: flex;
@@ -107,7 +107,7 @@ h3 {
   color: #666;
   padding: 10px 14px;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 0.75rem;
   background: #f7f7f7;
 }
 .pulse-section-nav button[aria-current] {
@@ -148,7 +148,7 @@ h3 {
   color: #666;
 }
 .pulse-date-strip strong {
-  font-size: 23px;
+  font-size: 1.4375rem;
   color: #111;
 }
 .pulse-date-strip button[aria-pressed='true'] {
@@ -164,11 +164,11 @@ h3 {
   gap: 24px;
   flex-wrap: wrap;
   color: #666;
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .pulse-agenda-summary strong {
   color: #111;
-  font-size: 17px;
+  font-size: 1.0625rem;
   margin-right: 4px;
 }
 .pulse-board {
@@ -190,13 +190,13 @@ h3 {
   border-bottom: 1px solid var(--line);
 }
 .pulse-lane-heading h2 {
-  font-size: 13px;
+  font-size: 0.8125rem;
 }
 .pulse-lane-heading > span {
   background: #f3f3f3;
   border-radius: 5px;
   padding: 2px 7px;
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .pulse-appointment {
   display: grid;
@@ -223,16 +223,16 @@ h3 {
   align-items: center;
 }
 .pulse-card-time strong {
-  font-size: 26px;
+  font-size: 1.625rem;
   letter-spacing: -1px;
   color: #111;
 }
 .pulse-appointment h3 {
-  font-size: 15px;
+  font-size: 0.9375rem;
 }
 .pulse-appointment p {
   color: #666;
-  font-size: 12px;
+  font-size: 0.75rem;
   margin-top: 5px;
 }
 .pulse-card-footer {
@@ -242,7 +242,7 @@ h3 {
   flex-wrap: wrap;
   padding-top: 12px;
   border-top: 1px solid var(--line);
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: #666;
 }
 .pulse-card-footer > span:first-child {
@@ -262,10 +262,10 @@ h3 {
   display: none;
 }
 .pulse-lane .empty-state h3 {
-  font-size: 13px;
+  font-size: 0.8125rem;
 }
 .pulse-lane .empty-state p {
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .pulse-overview > .button {
   justify-self: start;
@@ -280,7 +280,7 @@ h3 {
   gap: 12px;
 }
 .pulse-customer-heading h1 {
-  font-size: 36px;
+  font-size: 2.25rem;
   line-height: 1.15;
   max-width: 490px;
 }
@@ -296,7 +296,7 @@ h3 {
   background: #fafafa;
 }
 .pulse-last-visit h2 {
-  font-size: 21px;
+  font-size: 1.3125rem;
   margin: 8px 0;
 }
 .pulse-last-visit .booking-navigation {
@@ -317,7 +317,7 @@ h3 {
   color: #333;
 }
 .pulse-store-sign span {
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 550;
   letter-spacing: -0.5px;
 }
@@ -446,7 +446,7 @@ body .venue-cover-art > strong {
     gap: 6px;
   }
   .pulse-section-nav button {
-    font-size: 11px;
+    font-size: 0.6875rem;
     padding: 9px 10px;
   }
   .pulse-board {
@@ -458,13 +458,13 @@ body .venue-cover-art > strong {
   }
   .pulse-date-strip button {
     padding: 10px 2px;
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .pulse-date-strip strong {
-    font-size: 20px;
+    font-size: 1.25rem;
   }
   .pulse-customer-heading h1 {
-    font-size: 30px;
+    font-size: 1.875rem;
   }
   .pulse-last-visit {
     padding: 20px;
@@ -486,6 +486,6 @@ body .venue-cover-art > strong {
     padding: 0 18px;
   }
   .page-heading h1 {
-    font-size: 27px;
+    font-size: 1.6875rem;
   }
 }

@@ -1,3 +1,4 @@
+import { TextSizeControl } from '@/modules/shared/presentation/text-size';
 import { Bell, CalendarDays, Compass, Menu, ShoppingBag } from 'lucide-react';
 import { Brand } from '@/modules/shared/presentation/brand';
 import { Avatar } from '@/modules/shared/presentation/ui';
@@ -35,6 +36,7 @@ export function CustomerHeader({
         <Brand />
       </a>
       <div className="customer-header-tools">
+            <TextSizeControl />
         <button
           className="icon-button"
           aria-label={`Sacola com ${cartCount} itens`}

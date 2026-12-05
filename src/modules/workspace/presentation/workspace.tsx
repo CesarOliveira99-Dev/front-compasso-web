@@ -1,4 +1,6 @@
 'use client';
+import { ScrollRegion } from '@/modules/shared/presentation/scroll-region';
+import { TextSizeControl } from '@/modules/shared/presentation/text-size';
 import { pageMemoryKey, recalledPage, rememberPage } from "./page-memory";
 import { PageTutorial } from './page-tutorial';
 import { TimezoneProvider } from "@/modules/shared/presentation/timezone";
@@ -441,6 +443,8 @@ export function Workspace({signupMode}:{signupMode?:"solo"|"store"|"customer"} =
         />
       )}
       <aside className={`sidebar ${mobile ? 'open' : ''}`}>
+        <div className="mobile-sidebar-heading"><strong>Menu</strong><button className="icon-button" type="button" aria-label="Fechar menu" onClick={() => setMobile(false)}>×</button></div>
+        <ScrollRegion vertical className="sidebar-content" label="Opções do menu">
         <a
           className="brand"
           href="/"
@@ -593,6 +597,7 @@ export function Workspace({signupMode}:{signupMode?:"solo"|"store"|"customer"} =
             </button>}
           </div>
         </div>
+        </ScrollRegion>
       </aside>
       <div className="workspace">
         {!admin && (
@@ -630,6 +635,7 @@ export function Workspace({signupMode}:{signupMode?:"solo"|"store"|"customer"} =
             <strong>{currentLabel}</strong>
           </div>
           <div className="topbar-actions">
+            <TextSizeControl />
             <button className="topbar-search" aria-label="Pesquisar na plataforma" onClick={search}>
               <Search size={16} />
               <span>Encontre algo…</span>

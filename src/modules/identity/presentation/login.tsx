@@ -139,8 +139,8 @@ export function Login({ onLogin,signupMode }: { onLogin: () => Promise<void>;sig
         <div className={`login-form ${loginStores.length > 0 ? 'has-space-selection' : ''}`} style={loginStores.length > 0 ? { maxWidth: 470 } : undefined}>
           {loginStores.length > 0 ? (
             <div className="login-space-selection" style={{ display: 'grid', gap: 0 }}>
-              <span className="eyebrow" style={{ marginBottom: 16, fontSize: 10, letterSpacing: '0.14em' }}>LOGIN CONFIRMADO</span>
-              <h2 style={{ margin: 0, fontSize: 'clamp(28px, 3vw, 34px)', lineHeight: 1.2 }}>Selecione o espaço</h2>
+              <span className="eyebrow" style={{ marginBottom: 16, fontSize: ".625rem", letterSpacing: '0.14em' }}>LOGIN CONFIRMADO</span>
+              <h2 style={{ margin: 0, fontSize: 'clamp(1.75rem, 3vw, 2.125rem)', lineHeight: 1.2 }}>Selecione o espaço</h2>
               <p style={{ margin: '14px 0 0', lineHeight: 1.6 }}>Escolha o espaço que deseja abrir.</p>
               <div className="workspace-choices" style={{ display: 'grid', gap: 18, marginTop: 32 }}>
                 {loginStores.map((store) => (

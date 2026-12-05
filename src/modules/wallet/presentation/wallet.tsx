@@ -1,4 +1,5 @@
 'use client';
+import { ScrollRegion } from '@/modules/shared/presentation/scroll-region';
 import { useTimeFormats } from '@/modules/shared/presentation/timezone';
 
 import { money } from "@/modules/shared/domain/format";
@@ -287,7 +288,7 @@ export function WalletPage(props: SectionProps) {
               }
             />
             {wallet.expenses.length ? (
-              <div className="table-scroll">
+              <ScrollRegion>
                 <table>
                   <thead>
                     <tr>
@@ -327,7 +328,7 @@ export function WalletPage(props: SectionProps) {
                     ))}
                   </tbody>
                 </table>
-              </div>
+              </ScrollRegion>
             ) : (
               <Empty
                 title="Nenhuma despesa paga neste período"
@@ -421,7 +422,7 @@ export function WalletPage(props: SectionProps) {
                 ? wallet.entries
                 : wallet.projection
             ).length ? (
-              <div className="table-scroll">
+              <ScrollRegion>
                 <table>
                   <thead>
                     <tr>
@@ -457,7 +458,7 @@ export function WalletPage(props: SectionProps) {
                     ))}
                   </tbody>
                 </table>
-              </div>
+              </ScrollRegion>
             ) : (
               <Empty
                 title="Nenhum lançamento neste período"

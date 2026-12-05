@@ -36,20 +36,20 @@
   border-radius: 22px;
   background: #fff0e8;
   color: #a94e2a;
-  font-size: 30px;
+  font-size: 1.875rem;
   font-weight: 700;
 }
 .business-home-identity > div {
   padding-top: 18px;
 }
 .business-home-identity h1 {
-  font-size: 24px;
+  font-size: 1.5rem;
   margin: 5px 0 6px;
 }
 .business-home-identity p {
   margin: 0;
   color: var(--muted, #667085);
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 .staff-quick-calendar {
   max-width: 440px;
@@ -83,7 +83,7 @@
 }
 .staff-quick-calendar-heading strong {
   text-transform: capitalize;
-  font-size: 15px;
+  font-size: 0.9375rem;
 }
 .staff-quick-calendar-heading button {
   height: 34px;
@@ -106,7 +106,7 @@
 }
 .staff-quick-calendar-grid > span {
   text-align: center;
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: var(--muted, #667085);
   padding-bottom: 8px;
 }
@@ -148,7 +148,7 @@
   box-shadow: none;
 }
 .staff-quick-calendar > p {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted, #667085);
   margin: 12px 0 0;
 }
@@ -164,16 +164,16 @@
     width: 60px;
     height: 60px;
     border-radius: 18px;
-    font-size: 25px;
+    font-size: 1.5625rem;
   }
   .business-home-identity h1 {
-    font-size: 20px;
+    font-size: 1.25rem;
   }
   .business-home-identity .eyebrow {
-    font-size: 9px;
+    font-size: 0.5625rem;
   }
   .business-home-identity p {
-    font-size: 12px;
+    font-size: 0.75rem;
   }
   .staff-quick-calendar {
     max-width: none;

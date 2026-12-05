@@ -1,4 +1,5 @@
 "use client";
+import { ScrollRegion } from '@/modules/shared/presentation/scroll-region';
 import { MonthPicker } from "@/modules/shared/presentation/month-picker";
 import { useEffect, useMemo, useState } from "react";
 import {
@@ -348,21 +349,13 @@ export function StaffCalendar({ data, onOpen, onNew, onManageBlocks }: Props) {
         </div>
         {view !== "Dia" && (
           <div className="calendar-pan-hint">
-            <span>
-              <MoveHorizontal size={16} /> Deslize para ver todos os dias
-            </span>
+            <span><MoveHorizontal size={16} /> Deslize para ver todos os dias</span>
             <small>Rolagem lateral</small>
           </div>
         )}
         {view === "Mês" ? (
           <>
-            <div
-              className="staff-calendar-pan"
-              key={periodKey}
-              role="region"
-              aria-label="Calendário mensal com rolagem horizontal"
-              tabIndex={0}
-            >
+            <ScrollRegion className="staff-calendar-pan" key={periodKey} label="Calendário mensal">
               <div className="staff-month">
                 <div className="staff-month-head">
                   {["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"].map(
@@ -411,19 +404,13 @@ export function StaffCalendar({ data, onOpen, onNew, onManageBlocks }: Props) {
                   })}
                 </div>
               </div>
-            </div>
+            </ScrollRegion>
             <p className="calendar-instruction">
               Selecione uma data para abrir a semana correspondente.
             </p>
           </>
         ) : view === "Semana" ? (
-          <div
-            className="staff-calendar-pan"
-            key={periodKey}
-            role="region"
-            aria-label="Calendário semanal com rolagem horizontal"
-            tabIndex={0}
-          >
+          <ScrollRegion className="staff-calendar-pan" key={periodKey} label="Calendário semanal">
             <div className="staff-week">
               <div className="staff-week-corner" />
               {days.map((key) => (
@@ -515,10 +502,10 @@ export function StaffCalendar({ data, onOpen, onNew, onManageBlocks }: Props) {
                 </div>
               ))}
             </div>
-          </div>
+          </ScrollRegion>
         ) : (
           <section className="staff-day-view">
-            <div className="staff-day-strip" aria-label="Dias da semana">
+            <ScrollRegion className="staff-day-strip" label="Dias da semana">
               {days.map((key) => (
                 <button
                   key={key}
@@ -529,7 +516,7 @@ export function StaffCalendar({ data, onOpen, onNew, onManageBlocks }: Props) {
                   <strong>{dateFromKey(key).getUTCDate()}</strong>
                 </button>
               ))}
-            </div>
+            </ScrollRegion>
             <h2>{calendarLabel(selectedDate)}</h2>
             {daily.length ? (
               daily.map((a) => (

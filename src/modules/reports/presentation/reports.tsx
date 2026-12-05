@@ -1,4 +1,5 @@
 'use client';
+import { ScrollRegion } from '@/modules/shared/presentation/scroll-region';
 import { MonthPicker } from '@/modules/shared/presentation/month-picker';
 import { useTimeFormats } from '@/modules/shared/presentation/timezone';
 
@@ -102,7 +103,7 @@ export function ReportsPage(props: SectionProps) {
           </div>
           <section className="panel">
             {report.appointments.length ? (
-              <div className="table-scroll">
+              <ScrollRegion>
                 <table>
                   <thead>
                     <tr>
@@ -135,7 +136,7 @@ export function ReportsPage(props: SectionProps) {
                     ))}
                   </tbody>
                 </table>
-              </div>
+              </ScrollRegion>
             ) : (
               <Empty
                 title="Um mês que ainda vai ganhar histórias"

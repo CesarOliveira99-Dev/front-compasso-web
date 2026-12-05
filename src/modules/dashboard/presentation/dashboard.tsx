@@ -1,4 +1,5 @@
 'use client';
+import { ScrollRegion } from '@/modules/shared/presentation/scroll-region';
 import { useTimeFormats } from '@/modules/shared/presentation/timezone';
 
 import { openBooking } from '@/modules/appointments/presentation/booking-dialog';
@@ -303,7 +304,7 @@ export function DashboardPage(props: SectionProps) {
               action={<ActionLink onClick={() => navigate('appointments')}>Ver agenda</ActionLink>}
             />
             {dashboard.upcoming.length ? (
-              <div className="table-scroll">
+              <ScrollRegion>
                 <table>
                   <thead>
                     <tr>
@@ -339,7 +340,7 @@ export function DashboardPage(props: SectionProps) {
                     ))}
                   </tbody>
                 </table>
-              </div>
+              </ScrollRegion>
             ) : (
               <Empty
                 title="Espaço para novos encontros"

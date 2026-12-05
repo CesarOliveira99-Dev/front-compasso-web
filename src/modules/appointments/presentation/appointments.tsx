@@ -1,4 +1,5 @@
 'use client';
+import { ScrollRegion } from '@/modules/shared/presentation/scroll-region';
 import { useTimeFormats } from '@/modules/shared/presentation/timezone';
 
 import { money } from '@/modules/shared/domain/format';
@@ -103,7 +104,7 @@ export function AppointmentsPage(props: SectionProps) {
       </div>
       <section className="panel">
         {appointments.length ? (
-          <div className="table-scroll">
+          <ScrollRegion>
             <table className="appointments-table">
               <thead>
                 <tr>
@@ -237,7 +238,7 @@ export function AppointmentsPage(props: SectionProps) {
                 ))}
               </tbody>
             </table>
-          </div>
+          </ScrollRegion>
         ) : (
           <Empty
             title="Nenhum encontro por aqui"

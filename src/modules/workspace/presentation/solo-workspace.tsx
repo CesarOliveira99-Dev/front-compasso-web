@@ -1,4 +1,6 @@
 "use client";
+import { ScrollRegion } from '@/modules/shared/presentation/scroll-region';
+import { TextSizeControl } from '@/modules/shared/presentation/text-size';
 import { pageMemoryKey, usePageMemory } from "./page-memory";
 import { PageTutorial } from './page-tutorial';
 import { ReferralsPanel } from '@/modules/settings/presentation/referrals-panel';
@@ -540,6 +542,7 @@ export function SoloWorkspace(
           <Menu size={24} />
         </button>
         <Brand />
+        <TextSizeControl />
         <SoloAccountMenu navigate={navigate} logout={props.logout} />
       </header>
       <dialog
@@ -550,8 +553,8 @@ export function SoloWorkspace(
         onKeyDown={(event) => {
           if (event.key !== "Tab") return;
           const controls =
-            event.currentTarget.querySelectorAll<HTMLButtonElement>(
-              "button:not(:disabled)",
+            event.currentTarget.querySelectorAll<HTMLElement>(
+              "button:not(:disabled), a[href], input:not(:disabled), select:not(:disabled), textarea:not(:disabled), summary, [tabindex='0']",
             );
           const first = controls[0],
             last = controls[controls.length - 1];
@@ -590,13 +593,15 @@ export function SoloWorkspace(
               <X size={22} />
             </button>
           </div>
-          <SoloMenu
-            page={page}
-            navigate={navigate}
-            logout={props.logout}
-            workspaceProps={props}
-            beforeSwitch={() => setMenuOpen(false)}
-          />
+          <ScrollRegion vertical className="solo-drawer-content" label="Opções do menu">
+            <SoloMenu
+              page={page}
+              navigate={navigate}
+              logout={props.logout}
+              workspaceProps={props}
+              beforeSwitch={() => setMenuOpen(false)}
+            />
+          </ScrollRegion>
         </div>
       </dialog>
       <main className="solo-main">
@@ -609,6 +614,7 @@ export function SoloWorkspace(
             <small>Sua agenda privada, no seu compasso.</small>
           </div>
           <div className="solo-account-actions">
+            <TextSizeControl />
             <button className="text-button" onClick={() => navigate("billing")}>
               Plano {subscribedPlan?.name || "Solo"}
             </button>

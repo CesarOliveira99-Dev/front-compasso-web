@@ -8,7 +8,7 @@
   --space-section: 24px;
 }
 body {
-  font-size: 15px;
+  font-size: 0.9375rem;
   line-height: 1.6;
 }
 h1,
@@ -35,7 +35,7 @@ h4 {
 .solo-main .page-heading h1,
 .employee-content .page-heading h1 {
   font-family: var(--font-heading);
-  font-size: clamp(30px, 2.5vw, 40px);
+  font-size: clamp(1.875rem, 2.5vw, 2.5rem);
   font-weight: 400;
   line-height: 1.16;
   letter-spacing: -0.035em;
@@ -43,7 +43,7 @@ h4 {
 .page-heading p,
 .main-content .page-heading p,
 .solo-main .page-heading p {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.65;
   color: var(--muted);
   margin-top: 9px;
@@ -51,7 +51,7 @@ h4 {
 }
 .page-heading .eyebrow {
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: 0.6875rem;
   letter-spacing: 0.12em;
   line-height: 1.6;
 }
@@ -66,14 +66,14 @@ h4 {
 .settings-panel > h2 {
   font-family: var(--font-heading);
   font-weight: 400;
-  font-size: 22px;
+  font-size: 1.375rem;
   line-height: 1.25;
   letter-spacing: -0.025em;
   color: var(--ink);
 }
 .panel-heading p,
 .main-content .panel-heading p {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.6;
   color: var(--muted);
   margin-top: 7px;
@@ -89,38 +89,38 @@ h4 {
   gap: 16px;
 }
 .settings-panel > p {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.7;
   max-width: 76ch;
 }
 .settings-panel > h1,
 .solo-billing > h1 {
-  font-size: 34px;
+  font-size: 2.125rem;
   line-height: 1.2;
   font-weight: 400;
 }
 .agenda-chart-card h3,
 .solo-main .agenda-chart-card h3 {
   font-family: var(--font-heading);
-  font-size: 21px;
+  font-size: 1.3125rem;
   line-height: 1.3;
   font-weight: 400;
 }
 .dialog-header h2 {
   font-family: var(--font-heading);
-  font-size: 27px;
+  font-size: 1.6875rem;
   line-height: 1.25;
   font-weight: 400;
   letter-spacing: -0.03em;
 }
 .dialog-header p {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.6;
 }
 .form-grid .field > span,
 .settings-panel .field > span {
   font-family: var(--font-body);
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.5;
   font-weight: 550;
 }
@@ -132,7 +132,7 @@ h4 {
 .main-content .order-line strong,
 .solo-main .order-line strong {
   font-family: var(--font-body);
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   line-height: 1.5;
   color: var(--ink);
@@ -141,7 +141,7 @@ h4 {
 .main-content .order-line small,
 .solo-main .order-line small {
   font-family: var(--font-body);
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.6;
   color: var(--muted);
 }
@@ -156,28 +156,28 @@ h4 {
 }
 .solo-greeting .customer-greeting {
   font-family: var(--font-heading);
-  font-size: 27px;
+  font-size: 1.6875rem;
   line-height: 1.25;
   font-weight: 400;
   letter-spacing: -0.025em;
 }
 .solo-account-actions > .text-button {
   font-family: var(--font-body);
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.5;
 }
 .solo-greeting small {
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.5;
 }
 .solo-sidebar h2 {
   font-family: var(--font-heading);
-  font-size: 23px;
+  font-size: 1.4375rem;
   font-weight: 400;
 }
 .solo-sidebar nav button,
 .solo-menu-nav button {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.5;
 }
 .solo-main {
@@ -194,25 +194,25 @@ h4 {
   .main-content .page-heading h1,
   .solo-main .page-heading h1,
   .employee-content .page-heading h1 {
-    font-size: 30px;
+    font-size: 1.875rem;
     line-height: 1.18;
     letter-spacing: -0.03em;
   }
   .page-heading p,
   .main-content .page-heading p,
   .solo-main .page-heading p {
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 1.65;
   }
   .panel-heading h2,
   .solo-main .panel-heading h2,
   .main-content .panel-heading h2,
   .settings-panel > h2 {
-    font-size: 21px;
+    font-size: 1.3125rem;
     line-height: 1.3;
   }
   .solo-greeting .customer-greeting {
-    font-size: 23px;
+    font-size: 1.4375rem;
   }
   .solo-main .settings-panel > .panel-heading {
     padding: 0;
@@ -220,7 +220,7 @@ h4 {
   }
   .settings-panel > h1,
   .solo-billing > h1 {
-    font-size: 30px;
+    font-size: 1.875rem;
   }
   .solo-main .settings-panel {
     gap: 18px;
@@ -268,21 +268,21 @@ h4 {
 .solo-account-menu > summary:hover, .solo-account-menu > summary:focus-visible { background: var(--accent-soft); }
 .login-form.has-space-selection { max-width: 470px; }
 .login-space-selection { display: grid; gap: 0; }
-.login-space-selection > .eyebrow { display: block; margin-bottom: 14px; font-size: 10px; letter-spacing: .14em; color: var(--muted); }
-.login-space-selection > h2 { margin: 0; font-size: clamp(28px, 3vw, 34px); line-height: 1.2; color: var(--ink); }
-.login-space-selection > p { margin: 12px 0 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
+.login-space-selection > .eyebrow { display: block; margin-bottom: 14px; font-size: 0.625rem; letter-spacing: .14em; color: var(--muted); }
+.login-space-selection > h2 { margin: 0; font-size: clamp(1.75rem, 3vw, 2.125rem); line-height: 1.2; color: var(--ink); }
+.login-space-selection > p { margin: 12px 0 0; font-size: 0.875rem; line-height: 1.55; color: var(--muted); }
 .login-space-selection > .workspace-choices { display: grid; gap: 14px; margin-top: 30px; }
 .login-space-selection .workspace-choice { min-height: 96px; padding: 20px 22px; gap: 22px; background: var(--surface, #fff); transition: border-color .15s, box-shadow .15s; }
 .login-space-selection .workspace-choice:hover, .login-space-selection .workspace-choice:focus-visible { border-color: var(--accent); box-shadow: 0 5px 18px #18233812; }
 .login-space-selection .workspace-choice > span:first-child { gap: 8px; }
-.login-space-selection .workspace-choice strong { font-size: 16px; line-height: 1.35; }
-.login-space-selection .workspace-choice small { font-size: 12px; line-height: 1.5; }
-.login-space-action { display: inline-flex; align-items: center; gap: 7px; flex: 0 0 auto; white-space: nowrap; font-size: 13px; color: var(--ink); }
-.login-space-selection > .text-button { justify-self: start; margin-top: 25px; min-height: 36px; padding: 0; font-size: 12px; }
+.login-space-selection .workspace-choice strong { font-size: 1rem; line-height: 1.35; }
+.login-space-selection .workspace-choice small { font-size: 0.75rem; line-height: 1.5; }
+.login-space-action { display: inline-flex; align-items: center; gap: 7px; flex: 0 0 auto; white-space: nowrap; font-size: 0.8125rem; color: var(--ink); }
+.login-space-selection > .text-button { justify-self: start; margin-top: 25px; min-height: 36px; padding: 0; font-size: 0.75rem; }
 @media (max-width: 600px) {
   .login-space-selection > .workspace-choices { margin-top: 24px; }
   .login-space-selection .workspace-choice { min-height: 90px; padding: 16px; gap: 12px; }
-  .login-space-action { font-size: 12px; }
+  .login-space-action { font-size: 0.75rem; }
   .solo-account-actions { gap: 8px; }
 }
 
@@ -312,7 +312,7 @@ h4 {
   width: 100%;
 }
 .solo-menu-footer small {
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.5;
 }
 .solo-drawer-panel {
@@ -418,7 +418,7 @@ h4 {
     min-width: 0;
   }
   .admin-shell .admin-mobile-brand .brand-lockup {
-    font-size: 18px;
+    font-size: 1.125rem;
   }
   .admin-shell .topbar-actions {
     gap: 4px;
@@ -427,7 +427,7 @@ h4 {
   .admin-shell .topbar-actions > .button {
     padding: 8px;
     gap: 4px;
-    font-size: 12px;
+    font-size: 0.75rem;
   }
 }
 .toolbar > .search-field {
@@ -463,7 +463,7 @@ h4 {
   gap: 12px;
 }
 .care-action-summary h2 {
-  font-size: 22px;
+  font-size: 1.375rem;
 }
 .care-stat-grid {
   display: grid;
@@ -482,7 +482,7 @@ h4 {
 }
 .care-stat-grid strong {
   font-family: var(--font-body);
-  font-size: 22px;
+  font-size: 1.375rem;
   overflow-wrap: anywhere;
 }
 .care-stat-grid > button {
@@ -503,11 +503,11 @@ h4 {
 }
 .care-client-summary h3,
 .care-reminder h3 {
-  font-size: 22px;
+  font-size: 1.375rem;
 }
 .care-client-summary p,
 .care-return-form p {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.6;
 }
 .care-return-form > summary {
@@ -537,7 +537,7 @@ h4 {
   border-radius: 4px 4px 0 0;
 }
 .care-client-trend small {
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .care-tokens,
 .care-slot-list,
@@ -548,7 +548,7 @@ h4 {
 }
 .care-tokens > .button {
   padding: 7px 10px;
-  font-size: 12px;
+  font-size: 0.75rem;
   min-height: 36px;
 }
 .care-message-preview {
@@ -620,7 +620,7 @@ h4 {
     grid-template-columns: minmax(0, 1fr);
   }
   .care-stat-grid strong {
-    font-size: 20px;
+    font-size: 1.25rem;
   }
   .care-client-summary,
   .care-reminder,
@@ -658,7 +658,7 @@ h4 {
 }
 .care-service-production strong {
   font-family: var(--font-body);
-  font-size: 15px;
+  font-size: 0.9375rem;
 }
 @media (max-width: 800px) {
   .care-page-tabs {
@@ -675,7 +675,7 @@ h4 {
     padding: 10px 5px;
     white-space: normal;
     text-align: center;
-    font-size: 12px;
+    font-size: 0.75rem;
   }
 }
 .care-template-excerpt {
@@ -727,18 +727,18 @@ h4 {
 /* Preserve intrinsic scrolling only inside the calendar/table, never on the whole page. */
 .referral-panel { display: grid; gap: 18px; padding: 22px; width: 100%; }
 .referral-code { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.referral-code strong { font-family: monospace; font-size: 18px; letter-spacing: .08em; user-select: all; overflow-wrap: anywhere; }
+.referral-code strong { font-family: monospace; font-size: 1.125rem; letter-spacing: .08em; user-select: all; overflow-wrap: anywhere; }
 .referral-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
 .referral-metrics > div { display: grid; gap: 6px; padding: 14px; border-radius: 10px; background: var(--background); }
-.referral-metrics strong { font-size: 24px; line-height: 1.2; }
-.referral-metrics span { font-size: 12px; color: var(--muted); }
+.referral-metrics strong { font-size: 1.5rem; line-height: 1.2; }
+.referral-metrics span { font-size: 0.75rem; color: var(--muted); }
 .page-tutorial { position: relative; margin: 0 0 24px; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface, #fff); box-shadow: 0 4px 18px #18233808; }
 .page-tutorial .tutorial-close { position: absolute; top: 10px; right: 10px; min-width: 40px; min-height: 40px; }
-.tutorial-counter { display: block; padding-right: 36px; margin-bottom: 14px; font-size: 12px; color: var(--muted); }
-.page-tutorial h2 { margin: 0 32px 10px 0; font-size: 20px; line-height: 1.3; }
-.page-tutorial p { margin: 0; max-width: 650px; font-size: 14px; line-height: 1.6; }
+.tutorial-counter { display: block; padding-right: 36px; margin-bottom: 14px; font-size: 0.75rem; color: var(--muted); }
+.page-tutorial h2 { margin: 0 32px 10px 0; font-size: 1.25rem; line-height: 1.3; }
+.page-tutorial p { margin: 0; max-width: 650px; font-size: 0.875rem; line-height: 1.6; }
 .tutorial-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
-.tutorial-replay { display: inline-flex; align-items: center; gap: 7px; margin-bottom: 14px; font-size: 12px; }
+.tutorial-replay { display: inline-flex; align-items: center; gap: 7px; margin-bottom: 14px; font-size: 0.75rem; }
 @media (max-width: 600px) { .page-tutorial { padding: 18px; } .tutorial-actions .button { min-height: 44px; } }
 @media (max-width: 800px) {
   .staff-calendar-controls {
@@ -757,9 +757,9 @@ h4 {
     gap: 8px;
     padding: 8px;
   }
-  .staff-calendar-controls .staff-calendar-pickers label { gap: 4px; font-size: 11px; }
+  .staff-calendar-controls .staff-calendar-pickers label { gap: 4px; font-size: 0.6875rem; }
   .staff-calendar-controls .staff-calendar-pickers :is(input, select),
-  .staff-calendar-controls .month-picker { min-height: 40px; padding: 7px; font-size: 14px; }
+  .staff-calendar-controls .month-picker { min-height: 40px; padding: 7px; font-size: 0.875rem; }
   .staff-calendar-pan,
   .solo-main .staff-calendar-pan {
     max-height: max(240px, calc(100dvh - 280px));
@@ -804,8 +804,8 @@ input::-webkit-date-and-time-value { min-width: 0; text-align: left; }
   .staff-calendar-period { width: 100%; min-width: 0; grid-template-columns: 36px minmax(0, 1fr) 36px auto; }
   .staff-calendar-period > strong { min-width: 0; line-height: 1.4; }
   .solo-main .staff-calendar-pickers { width: 100%; grid-template-columns: minmax(0, 1fr); }
-  .staff-calendar-pickers :is(input, select) { min-height: 44px; font-size: 16px; }
-  .month-picker { min-height: 44px; font-size: 16px; }
+  .staff-calendar-pickers :is(input, select) { min-height: 44px; font-size: 1rem; }
+  .month-picker { min-height: 44px; font-size: 1rem; }
   .care-list-row > .row-actions { width: 100%; display: flex; flex-wrap: wrap; }
   .care-list-row > .row-actions > .button { flex: 1 1 140px; min-width: 0; }
   .plan-manage > :is(.button, a) { flex: 1 1 140px; min-width: 0; text-align: center; justify-content: center; }

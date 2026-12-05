@@ -28,7 +28,7 @@
 body {
   background: var(--background);
   color: var(--text);
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 button:not(:disabled),
 button:not(:disabled) *,
@@ -48,18 +48,18 @@ h4 {
   font-family: var(--font-heading);
 }
 h1 {
-  font-size: 30px;
+  font-size: 1.875rem;
   line-height: 1.18;
   font-weight: 650;
   letter-spacing: -1.1px;
 }
 h2 {
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 600;
   letter-spacing: -0.35px;
 }
 h3 {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 600;
 }
 .panel,
@@ -70,7 +70,7 @@ h3 {
   box-shadow: 0 2px 7px #18233804;
 }
 .button {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 550;
   border-radius: 8px;
   padding: 10px 14px;
@@ -113,7 +113,7 @@ textarea {
   border-radius: 8px;
   color: var(--ink);
   background: #fff;
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 input:focus,
 select:focus,
@@ -127,13 +127,13 @@ textarea::placeholder {
   opacity: 1;
 }
 .eyebrow {
-  font-size: 12px;
+  font-size: 0.75rem;
   letter-spacing: 0.55px;
   color: #5d6779;
   font-weight: 550;
 }
 .field > span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: #49576c;
   font-weight: 550;
 }
@@ -143,10 +143,10 @@ textarea::placeholder {
   color: #606b7b;
 }
 .page-heading h1 {
-  font-size: 30px;
+  font-size: 1.875rem;
 }
 .page-heading p {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.6;
 }
 .page-heading {
@@ -154,7 +154,7 @@ textarea::placeholder {
   align-items: center;
 }
 .badge {
-  font-size: 12px;
+  font-size: 0.75rem;
   border-radius: 6px;
   padding: 5px 8px;
   font-weight: 500;
@@ -209,7 +209,7 @@ textarea::placeholder {
   align-items: center;
   gap: 11px;
   color: var(--ink);
-  font-size: 23px;
+  font-size: 1.4375rem;
   letter-spacing: -1.1px;
   font-weight: 700;
   line-height: 1.3;
@@ -273,7 +273,7 @@ textarea::placeholder {
   padding: 0 10px 24px;
 }
 .sidebar .brand-lockup {
-  font-size: 21px;
+  font-size: 1.3125rem;
   gap: 8px;
 }
 .business-switch {
@@ -296,7 +296,7 @@ textarea::placeholder {
   margin-bottom: 17px;
 }
 .nav-label {
-  font-size: 10px;
+  font-size: 0.625rem;
   letter-spacing: 0.8px;
   color: #6b7585;
   padding: 0 10px;
@@ -307,7 +307,7 @@ textarea::placeholder {
   min-height: 42px;
   padding: 10px;
   gap: 10px;
-  font-size: 12px;
+  font-size: 0.75rem;
   white-space: normal;
   color: #556177;
   border-radius: 8px;
@@ -357,7 +357,7 @@ textarea::placeholder {
   padding: 15px 0;
 }
 .sidebar-profile strong {
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 .workspace {
   margin-left: 240px;
@@ -452,7 +452,7 @@ textarea::placeholder {
   color: #91413b;
   width: 35px;
   height: 35px;
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .customer-profile[aria-current] {
   border-color: #d9897d;
@@ -480,7 +480,7 @@ textarea::placeholder {
   background: none;
   color: #5a6577;
   padding: 10px 14px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 550;
   line-height: 1.35;
   white-space: nowrap;
@@ -511,20 +511,20 @@ textarea::placeholder {
   max-width: 590px;
 }
 .pulse-customer-heading .customer-greeting {
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 600;
   color: var(--ink);
   letter-spacing: -0.35px;
   margin: 0 0 2px;
 }
 .pulse-customer-heading h1 {
-  font-size: 36px;
+  font-size: 2.25rem;
   line-height: 1.15;
   letter-spacing: -1.4px;
   max-width: 470px;
 }
 .pulse-customer-heading > p {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: #606b7b;
   line-height: 1.6;
 }
@@ -552,7 +552,7 @@ textarea::placeholder {
   border-radius: 10px;
   padding-left: 16px;
   box-shadow: 0 2px 6px #18233804;
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 .discovery-page > .catalog-grid {
   margin: 0;
@@ -570,7 +570,7 @@ textarea::placeholder {
   border-radius: 6px;
   padding: 5px 8px;
   color: #5c6576;
-  font-size: 11px;
+  font-size: 0.6875rem;
   white-space: nowrap;
 }
 .discovery-card {
@@ -588,13 +588,13 @@ textarea::placeholder {
   box-shadow: 0 5px 14px #1823380a;
 }
 .discovery-card h2 {
-  font-size: 15px;
+  font-size: 0.9375rem;
   letter-spacing: -0.25px;
   padding: 0 6px;
 }
 .discovery-card p {
   padding: 0 6px;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: #606b7b;
 }
 .discovery-card > .button {
@@ -659,7 +659,7 @@ textarea::placeholder {
   align-items: center;
   gap: 8px;
   color: #425779;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 600;
   margin-bottom: 12px;
 }
@@ -670,12 +670,12 @@ textarea::placeholder {
   padding: 6px;
 }
 .pulse-last-visit h2 {
-  font-size: 23px;
+  font-size: 1.4375rem;
   letter-spacing: -0.65px;
   margin: 0 0 8px;
 }
 .pulse-last-visit p {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.6;
   color: #4f5f79;
 }
@@ -711,17 +711,17 @@ textarea::placeholder {
   padding: 0 6px;
 }
 .employee-sidebar .brand-lockup {
-  font-size: 21px;
+  font-size: 1.3125rem;
   gap: 8px;
 }
 .staff-user {
   display: grid;
   gap: 5px;
   color: var(--ink);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .staff-user small {
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: #606b7b;
 }
 .employee-sidebar .staff-user {
@@ -742,7 +742,7 @@ textarea::placeholder {
   padding: 13px 10px;
   border-radius: 8px;
   color: #556177;
-  font-size: 12px;
+  font-size: 0.75rem;
   text-align: left;
 }
 .staff-side-navigation button[aria-current] {
@@ -800,7 +800,7 @@ textarea::placeholder {
   min-width: 0;
 }
 .work-days legend {
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--ink);
   margin-bottom: 15px;
@@ -840,7 +840,7 @@ textarea::placeholder {
   border: 1px solid #dcdfe5;
   border-radius: 6px;
   background: #fff;
-  font-size: 12px;
+  font-size: 0.75rem;
   padding: 8px;
   color: var(--ink);
 }
@@ -919,7 +919,7 @@ textarea::placeholder {
   flex-wrap: wrap;
 }
 .staff-calendar-period > strong {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--ink);
   font-weight: 600;
 }
@@ -943,7 +943,7 @@ textarea::placeholder {
   justify-content: center;
   min-height: 39px;
   padding: 9px 13px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 550;
   border: 1px solid transparent;
   border-radius: 8px;
@@ -971,7 +971,7 @@ textarea::placeholder {
 .staff-calendar-pickers label {
   display: grid;
   gap: 7px;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 550;
   color: #5f6979;
   min-width: 0;
@@ -984,7 +984,7 @@ textarea::placeholder {
   min-width: 0;
   box-sizing: border-box;
   padding: 10px;
-  font-size: 12px;
+  font-size: 0.75rem;
   min-height: 39px;
   max-width: 100%;
 }
@@ -998,14 +998,14 @@ textarea::placeholder {
 .staff-calendar-meta > select {
   max-width: 240px;
   width: auto;
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .calendar-legend {
   display: flex;
   gap: 15px;
   flex-wrap: wrap;
   color: #606b7b;
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .calendar-legend > span {
   display: inline-flex;
@@ -1023,7 +1023,7 @@ textarea::placeholder {
   justify-content: space-between;
   gap: 10px;
   color: #68758a;
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .calendar-pan-hint > span {
   display: flex;
@@ -1031,7 +1031,7 @@ textarea::placeholder {
   align-items: center;
 }
 .calendar-pan-hint small {
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: #a33936;
 }
 .staff-calendar-pan {
@@ -1074,11 +1074,11 @@ textarea::placeholder {
   background: var(--background);
   padding: 14px 3px 22px;
   border-bottom: 1px solid #e5dfdb;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: #68758a;
 }
 .staff-week-day strong {
-  font-size: 31px;
+  font-size: 1.9375rem;
   font-weight: 700;
   color: #706b67;
   letter-spacing: -1.5px;
@@ -1117,7 +1117,7 @@ textarea::placeholder {
   background: var(--background);
 }
 .staff-time-axis {
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: #7d828a;
   display: flex;
   flex-direction: column;
@@ -1171,7 +1171,7 @@ textarea::placeholder {
 }
 .staff-calendar-event > span,
 .staff-calendar-event > strong {
-  font-size: 11px;
+  font-size: 0.6875rem;
   line-height: 1.3;
 }
 .staff-calendar-event strong {
@@ -1204,7 +1204,7 @@ textarea::placeholder {
 .staff-month-head span {
   text-align: center;
   padding: 14px 4px;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: #657083;
   font-weight: 550;
 }
@@ -1241,7 +1241,7 @@ textarea::placeholder {
   box-shadow: inset 0 0 0 1px #e7b6aa;
 }
 .month-day-number {
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 550;
   display: grid;
   place-items: center;
@@ -1261,7 +1261,7 @@ textarea::placeholder {
   width: 100%;
 }
 .staff-month-event {
-  font-size: 12px;
+  font-size: 0.75rem;
   border-radius: 3px;
   padding: 5px 6px;
   display: flex;
@@ -1270,16 +1270,16 @@ textarea::placeholder {
   line-height: 1.3;
 }
 .staff-month-event strong {
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 500;
   overflow-wrap: anywhere;
 }
 .staff-month-events small {
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: #606b7b;
 }
 .calendar-instruction {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: #68758a;
 }
 .staff-day-view {
@@ -1303,7 +1303,7 @@ textarea::placeholder {
   border: 1px solid #dedfe5;
   border-radius: 7px;
   background: #fff;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: #59677b;
 }
 .staff-day-strip button[aria-pressed='true'] {
@@ -1312,7 +1312,7 @@ textarea::placeholder {
   color: #fff;
 }
 .staff-day-strip strong {
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 .staff-day-card {
   display: grid;
@@ -1325,14 +1325,14 @@ textarea::placeholder {
   text-align: left;
 }
 .staff-day-card time {
-  font-size: 19px;
+  font-size: 1.1875rem;
   font-weight: 600;
 }
 .staff-day-card h3 {
   color: inherit;
 }
 .staff-day-card p {
-  font-size: 12px;
+  font-size: 0.75rem;
   margin: 5px 0 8px;
   color: inherit;
 }
@@ -1342,11 +1342,11 @@ textarea::placeholder {
   flex-wrap: wrap;
   padding-top: 16px;
   border-top: 1px solid var(--line);
-  font-size: 12px;
+  font-size: 0.75rem;
   color: #606b7b;
 }
 .staff-calendar-summary strong {
-  font-size: 17px;
+  font-size: 1.0625rem;
   color: var(--ink);
   margin-right: 4px;
 }
@@ -1551,7 +1551,7 @@ textarea::placeholder {
     display: inline-flex;
   }
   .admin-mobile-brand .brand-lockup {
-    font-size: 22px;
+    font-size: 1.375rem;
   }
   .admin-shell .breadcrumb > span,
   .admin-shell .breadcrumb > strong,
@@ -1566,7 +1566,7 @@ textarea::placeholder {
     display: none;
   }
   .page-heading h1 {
-    font-size: 27px;
+    font-size: 1.6875rem;
   }
   .page-heading {
     align-items: flex-start;
@@ -1577,7 +1577,7 @@ textarea::placeholder {
     gap: 16px;
   }
   .customer-header .brand-lockup {
-    font-size: 22px;
+    font-size: 1.375rem;
     gap: 9px;
   }
   .customer-header-tools {
@@ -1600,7 +1600,7 @@ textarea::placeholder {
     justify-self: stretch;
   }
   .customer-navigation button {
-    font-size: 12px;
+    font-size: 0.75rem;
     padding: 10px 8px;
     gap: 7px;
     flex: 1;
@@ -1619,16 +1619,16 @@ textarea::placeholder {
     height: 32px;
   }
   .pulse-customer-heading h1 {
-    font-size: 31px;
+    font-size: 1.9375rem;
   }
   .pulse-customer-heading .customer-greeting {
-    font-size: 19px;
+    font-size: 1.1875rem;
   }
   .pulse-last-visit {
     padding: 20px;
   }
   .pulse-last-visit h2 {
-    font-size: 22px;
+    font-size: 1.375rem;
   }
   .discovery-page > .field {
     max-width: none;
@@ -1643,7 +1643,7 @@ textarea::placeholder {
     align-items: flex-start;
   }
   .discovery-results-heading h2 {
-    font-size: 17px;
+    font-size: 1.0625rem;
   }
   .discovery-results-heading small {
     white-space: normal;
@@ -1686,7 +1686,7 @@ textarea::placeholder {
     display: grid;
     justify-items: center;
     gap: 6px;
-    font-size: 11px;
+    font-size: 0.6875rem;
     color: #606b7b;
     padding: 5px;
   }
@@ -1706,13 +1706,13 @@ textarea::placeholder {
     gap: 6px;
   }
   .staff-calendar-period > strong {
-    font-size: 13px;
+    font-size: 0.8125rem;
     text-align: center;
     overflow-wrap: anywhere;
   }
   .staff-calendar-period .button {
     padding: 8px;
-    font-size: 12px;
+    font-size: 0.75rem;
     min-width: 0;
   }
   .calendar-view-switch {
@@ -1723,7 +1723,7 @@ textarea::placeholder {
   .calendar-view-switch button {
     min-height: 46px;
     padding: 11px 5px;
-    font-size: 13px;
+    font-size: 0.8125rem;
   }
   .staff-calendar-pickers {
     grid-template-columns: minmax(0, 1fr);
@@ -1750,10 +1750,10 @@ textarea::placeholder {
     display: flex;
   }
   .calendar-pan-hint span {
-    font-size: 12px;
+    font-size: 0.75rem;
   }
   .calendar-pan-hint small {
-    font-size: 11px;
+    font-size: 0.6875rem;
   }
   .staff-calendar-meta > select {
     max-width: 100%;
@@ -1792,12 +1792,12 @@ textarea::placeholder {
     min-width: 24px;
   }
   .customer-header .brand-lockup {
-    font-size: 21px;
+    font-size: 1.3125rem;
     gap: 7px;
   }
   .customer-navigation button {
     flex-direction: column;
-    font-size: 11.5px;
+    font-size: 0.71875rem;
     gap: 4px;
   }
   .calendar-pan-hint {
@@ -1826,7 +1826,7 @@ textarea::placeholder {
   textarea,
   .staff-calendar-pickers input,
   .staff-calendar-pickers select {
-    font-size: 16px;
+    font-size: 1rem;
   }
 }
 @media (prefers-reduced-motion: reduce) {

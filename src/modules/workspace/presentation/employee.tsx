@@ -1,4 +1,5 @@
 'use client';
+import { TextSizeControl } from '@/modules/shared/presentation/text-size';
 import { pageMemoryKey, usePageMemory } from "./page-memory";
 import { PageTutorial } from './page-tutorial';
 import { ClientCarePage } from './client-care';
@@ -72,6 +73,7 @@ export function EmployeeWorkspace(props: SectionProps & { logout: () => Promise<
             <small>{props.data.settings.businessName}</small>
           </div>
           <div className="employee-header-actions">
+            <TextSizeControl />
             <button
               className="icon-button"
               aria-label="Abrir notificações"
