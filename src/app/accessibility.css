@@ -74,6 +74,22 @@
   margin: 0;
   accent-color: var(--accent, var(--ink));
   cursor: pointer;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.text-size-slider input:focus {
+  outline: none;
+  box-shadow: none;
+}
+.text-size-slider input:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid var(--accent, var(--ink));
+  outline-offset: 3px;
+}
+.text-size-slider input:focus-visible::-moz-range-thumb {
+  outline: 2px solid var(--accent, var(--ink));
+  outline-offset: 3px;
 }
 .text-size-stops {
   display: flex;
@@ -376,3 +392,4 @@
 @media (max-width: 380px) {
   .calendar-view-switch > button { flex-direction: column; gap: 4px; hyphens: none; }
 }
+
