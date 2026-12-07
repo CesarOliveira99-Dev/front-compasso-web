@@ -1,0 +1,395 @@
+/* Text uses rem; changing the root size preserves browser zoom and user defaults. */
+.text-size-control {
+  position: relative;
+  flex: 0 0 auto;
+  color: var(--ink);
+}
+.text-size-control > summary {
+  display: grid;
+  place-items: center;
+  list-style: none;
+  cursor: pointer;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  font:
+    600 20px Georgia,
+    serif;
+}
+.text-size-control > summary::-webkit-details-marker {
+  display: none;
+}
+.text-size-control > summary:hover,
+.text-size-control[open] > summary {
+  background: var(--accent-soft, var(--sand));
+}
+.text-size-control > summary:focus-visible {
+  outline: 3px solid var(--accent, var(--ink));
+  outline-offset: 3px;
+}
+.text-size-popover {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 90;
+  width: min(280px, calc(100vw - 32px));
+  padding: 18px;
+  display: grid;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+.text-size-popover label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.text-size-popover output {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.text-size-slider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.text-size-slider > span:first-child {
+  font:
+    16px Georgia,
+    serif;
+}
+.text-size-slider > span:last-child {
+  font:
+    28px Georgia,
+    serif;
+}
+.text-size-slider input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  accent-color: var(--accent, var(--ink));
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.text-size-slider input:focus {
+  outline: none;
+  box-shadow: none;
+}
+.text-size-slider input:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid var(--accent, var(--ink));
+  outline-offset: 3px;
+}
+.text-size-slider input:focus-visible::-moz-range-thumb {
+  outline: 2px solid var(--accent, var(--ink));
+  outline-offset: 3px;
+}
+.text-size-stops {
+  display: flex;
+  justify-content: space-between;
+  margin: -9px 39px 4px 30px;
+  pointer-events: none;
+}
+.text-size-stops span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--line);
+}
+.text-size-stops .selected {
+  background: var(--accent, var(--ink));
+}
+.text-size-popover > button {
+  justify-self: start;
+  min-height: 44px;
+  padding: 6px 0;
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 0.8125rem;
+}
+.solo-mobile-topbar > .text-size-control {
+  margin-left: auto;
+}
+.solo-mobile-topbar > .text-size-control + .solo-account-menu {
+  margin-left: 0;
+}
+@media (max-width: 800px) {
+  .solo-account-actions > .text-size-control {
+    display: none;
+  }
+  .solo-mobile-topbar {
+    gap: 8px;
+  }
+  .solo-mobile-topbar > .brand {
+    min-width: 0;
+  }
+  .solo-mobile-topbar .brand-lockup {
+    font-size: clamp(18px, 5vw, 24px);
+  }
+}
+
+.scroll-region,
+.scroll-region-frame {
+  min-width: 0;
+  max-width: 100%;
+}
+.scroll-region-frame {
+  position: relative;
+}
+.scroll-region-cues {
+  display: none;
+}
+.mobile-sidebar-heading {
+  display: none;
+}
+.sidebar > .scroll-region,
+.sidebar > .scroll-region > .scroll-region-frame,
+.sidebar-content {
+  display: contents;
+}
+@media (max-width: 800px) {
+  .scroll-region-frame::before,
+  .scroll-region-frame::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 12px;
+    z-index: 6;
+    pointer-events: none;
+    opacity: 0;
+  }
+  .scroll-region-frame::before {
+    left: 0;
+    background: linear-gradient(to right, #18233825, transparent);
+  }
+  .scroll-region-frame::after {
+    right: 0;
+    background: linear-gradient(to left, #18233825, transparent);
+  }
+  .scroll-region-frame.more-left::before,
+  .scroll-region-frame.more-right::after {
+    opacity: 1;
+  }
+  .scroll-region :is(.table-scroll, .staff-calendar-pan) {
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y pinch-zoom;
+    overscroll-behavior-x: contain;
+    overscroll-behavior-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--muted) var(--sand);
+  }
+  .scroll-region .table-scroll {
+    overflow-x: auto;
+  }
+  .scroll-region .staff-calendar-pan {
+    max-height: max(280px, 60dvh);
+  }
+  .scroll-region-cues {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 8px;
+    min-height: 36px;
+    border-top: 1px solid var(--line);
+    color: var(--text);
+    background: var(--surface);
+    font-size: 0.75rem;
+  }
+  .scroll-region-vertical-cue {
+    flex: 1 0 100%;
+    text-align: center;
+    padding-bottom: 5px;
+    font-size: 0.6875rem;
+  }
+  .solo-main .staff-calendar-main > .page-heading > .row-actions {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  }
+  .solo-main .staff-calendar-main > .page-heading > .row-actions > .button {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .calendar-view-switch > button {
+    overflow-wrap: normal;
+    hyphens: auto;
+  }
+  :is(.solo-main, .main-content, .dialog)
+    :is(
+      input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+      select,
+      textarea
+    ) {
+    font-size: max(1rem, 16px);
+  }
+  .scroll-region-cues > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex: 1;
+    text-align: center;
+  }
+  .scroll-region-cues button {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    min-width: 44px;
+    min-height: 44px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--sand);
+    color: var(--ink);
+  }
+  .scroll-region-cues button:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+  .scroll-region-vertical {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    flex: 1;
+    overflow: hidden;
+  }
+  .scroll-region-vertical > .scroll-region-frame {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .scroll-region-vertical .scroll-region-frame::before,
+  .scroll-region-vertical .scroll-region-frame::after {
+    left: 0;
+    right: 0;
+    width: auto;
+    height: 12px;
+  }
+  .scroll-region-vertical .scroll-region-frame::before {
+    top: 0;
+    bottom: auto;
+    background: linear-gradient(to bottom, #18233825, transparent);
+  }
+  .scroll-region-vertical .scroll-region-frame::after {
+    top: auto;
+    bottom: 0;
+    background: linear-gradient(to top, #18233825, transparent);
+  }
+  .scroll-region-vertical .more-above::before,
+  .scroll-region-vertical .more-below::after {
+    opacity: 1;
+  }
+  .solo-drawer {
+    overflow: hidden;
+  }
+  .solo-drawer-panel {
+    height: 100%;
+    min-height: 0;
+    padding: 16px 0 0;
+    gap: 10px;
+  }
+  .solo-drawer-heading {
+    padding: 0 20px;
+    flex-shrink: 0;
+  }
+  .solo-drawer-content {
+    min-height: 0;
+    overflow-y: auto;
+    padding: 10px 20px max(20px, env(safe-area-inset-bottom));
+    overscroll-behavior-y: contain;
+    touch-action: pan-y pinch-zoom;
+    scrollbar-width: thin;
+    scrollbar-color: var(--muted) var(--sand);
+  }
+  .solo-drawer-content > .brand {
+    margin-bottom: 18px;
+  }
+  .solo-drawer-content > h2 {
+    margin-bottom: 18px;
+  }
+  .solo-menu-nav button {
+    min-height: 44px;
+    width: 100%;
+  }
+  .scroll-region-vertical > .scroll-region-cues {
+    flex-shrink: 0;
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+}
+@media (max-width: 760px) {
+  .sidebar {
+    height: 100dvh;
+    padding: 12px 0 0;
+    overflow: hidden;
+  }
+  .mobile-sidebar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 16px 8px;
+  }
+  .mobile-sidebar-heading .icon-button {
+    min-width: 44px;
+    min-height: 44px;
+    font-size: 1.5rem;
+  }
+  .sidebar > .scroll-region,
+  .sidebar > .scroll-region > .scroll-region-frame {
+    display: flex;
+  }
+  .sidebar-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 10px 16px max(16px, env(safe-area-inset-bottom));
+    overscroll-behavior-y: contain;
+    touch-action: pan-y pinch-zoom;
+    scrollbar-width: thin;
+    scrollbar-color: var(--muted) var(--sand);
+  }
+  .sidebar-content > * {
+    flex-shrink: 0;
+  }
+  .sidebar-content nav {
+    overflow: visible;
+    flex: none;
+  }
+  .sidebar-content .nav-item {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-region * {
+    scroll-behavior: auto;
+  }
+}
+
+.sidebar-content > .brand {
+  padding: 0 10px 24px;
+}
+
+@media (max-width: 800px) {
+  /* A tall sticky filter block can otherwise cover the calendar on small phones. */
+  .staff-calendar-controls { position: static; }
+  .calendar-pan-hint { display: none; }
+}
+@media (max-width: 380px) {
+  .calendar-view-switch > button { flex-direction: column; gap: 4px; hyphens: none; }
+}
+
